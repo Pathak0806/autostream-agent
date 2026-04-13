@@ -1,0 +1,66 @@
+{
+  "product_name": "AutoStream",
+  "tagline": "Automated video editing tools for content creators",
+  "plans": [
+    {
+      "name": "Basic Plan",
+      "price_monthly": 29,
+      "videos_per_month": 10,
+      "resolution": "720p",
+      "features": [
+        "10 videos/month",
+        "720p resolution",
+        "Basic auto-cut and trim",
+        "Standard templates",
+        "Email support"
+      ]
+    },
+    {
+      "name": "Pro Plan",
+      "price_monthly": 79,
+      "videos_per_month": "Unlimited",
+      "resolution": "4K",
+      "features": [
+        "Unlimited videos",
+        "4K resolution",
+        "AI-powered captions",
+        "Advanced auto-edit engine",
+        "Priority 24/7 support",
+        "Custom brand overlays",
+        "Analytics dashboard"
+      ]
+    }
+  ],
+  "policies": [
+    {
+      "topic": "Refund Policy",
+      "detail": "No refunds are provided after 7 days of purchase. Within 7 days, full refunds are available upon request."
+    },
+    {
+      "topic": "Support",
+      "detail": "24/7 support is available exclusively on the Pro plan. Basic plan users have access to email support during business hours."
+    },
+    {
+      "topic": "Free Trial",
+      "detail": "A 7-day free trial is available for the Pro plan. No credit card required to start."
+    },
+    {
+      "topic": "Cancellation",
+      "detail": "You can cancel your subscription at any time. Access remains active until the end of the billing period."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What platforms does AutoStream work with?",
+      "answer": "AutoStream works with YouTube, Instagram Reels, TikTok, LinkedIn, and Twitter/X. You can export in any aspect ratio (16:9, 9:16, 1:1)."
+    },
+    {
+      "question": "Can I upgrade from Basic to Pro?",
+      "answer": "Yes, you can upgrade anytime from your dashboard. You'll be charged the prorated difference for the remainder of the billing cycle."
+    },
+    {
+      "question": "Does AutoStream require video editing experience?",
+      "answer": "No experience required. AutoStream uses AI to handle cuts, transitions, and captions automatically. Just upload your raw footage."
+    }
+  ]
+}
